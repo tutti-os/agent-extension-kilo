@@ -48,6 +48,10 @@ Fixed-source traceability:
   executable passed ACP initialize.
 - Runtime-owned model and configuration projection follows the standard ACP
   patterns demonstrated by the Tutti reference extensions.
+- `computerUse` is declared as a Tutti-delivered Skill capability, not as a
+  provider-native ACP tool. Kilo's fixed-source workspace Skill discovery and
+  `/name` invocation prove the delivery contract; Tutti continues to gate the
+  capability on host driver readiness and user settings.
 
 ## Corrected
 

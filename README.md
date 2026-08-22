@@ -13,7 +13,7 @@ Kilo-specific runtime, provider enum, event parsing, or React code to Tutti.
 | Agent key              | `kilo`                                                       |
 | Tutti Agent Target     | `extension:kilo`                                             |
 | Open provider metadata | `acp:kilo`                                                   |
-| Extension version      | `2.0.0`                                                      |
+| Extension version      | `2.0.4`                                                      |
 | Signing key ID         | `tutti-kilo-release-v1`                                      |
 | Release base URL       | `https://d1x7gb6wqsqmnm.cloudfront.net/tutti-agent-releases` |
 
@@ -85,6 +85,13 @@ workspace `.kilo/skills`, `.kilocode/skills`, `.agents/skills`, and
 `.claude/skills`, plus user `.agents/skills` and `.claude/skills`. Only those
 safe local roots are declared; config-provided URLs and platform-dependent
 config directories are intentionally omitted.
+
+The extension also declares `computerUse`. Tutti provides that capability by
+materializing its host-owned computer-use Skill into the declared workspace
+Skill roots when the local computer driver is ready. Kilo's verified local
+Skill discovery and `/name` invocation therefore provide the delivery path;
+the extension does not add a Kilo-specific desktop tool or bypass Tutti's
+readiness and user-setting checks.
 
 ## Local setup and validation
 

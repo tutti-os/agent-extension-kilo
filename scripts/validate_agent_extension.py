@@ -65,6 +65,7 @@ CAPABILITY_KEYS = {
     "mcpHttp",
     "mcpSse",
     "planMode",
+    "computerUse",
     "skills",
 }
 
