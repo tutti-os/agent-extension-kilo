@@ -17,7 +17,7 @@ if (composer.model?.source !== 'acp-session-models' || composer.permission?.sour
 const tools = JSON.parse(await readFile(path.join(packageDir, manifest.profiles.tools), 'utf8'));
 if (!Array.isArray(tools.tools) || tools.tools.length !== 0) throw new Error('tool mappings require source or probe evidence');
 const capabilities = JSON.parse(await readFile(path.join(packageDir, manifest.profiles.capabilities), 'utf8'));
-const expectedCapabilities = { imageInput: true, audioInput: false, embeddedContext: true, interrupt: false, resume: true, permissionModes: false, modelSelection: true, mcpHttp: true, mcpSse: true, planMode: true, skills: true };
+const expectedCapabilities = { imageInput: true, audioInput: false, embeddedContext: true, interrupt: false, resume: true, permissionModes: false, modelSelection: true, mcpHttp: true, mcpSse: true, planMode: true, computerUse: true, skills: true };
 if (JSON.stringify(capabilities.declared) !== JSON.stringify(expectedCapabilities)) throw new Error('capabilities must match reviewed ACP and source evidence');
 const expectedSkillRoots = ['workspace:.kilo/skills', 'workspace:.kilocode/skills', 'workspace:.agents/skills', 'workspace:.claude/skills', 'user:.agents/skills', 'user:.claude/skills'];
 const actualSkillRoots = composer.skills?.roots?.map((entry) => `${entry.scope}:${entry.path}`);

@@ -3,6 +3,8 @@
 Verification dates: 2026-07-17 and an exact-version rerun on 2026-07-18
 (Asia/Singapore).
 
+Capability-contract review: 2026-08-22 (Asia/Shanghai).
+
 The probe used an isolated temporary npm prefix and a clean temporary home. It
 did not inherit credentials and did not send `session/prompt`.
 
@@ -76,6 +78,17 @@ with `available_commands_update` and five commands. Command names were not
 retained and are not frozen into the signed profile. This confirms that the
 runtime publishes commands asynchronously; the extension keeps them
 runtime-owned and does not reinterpret `mode` as permission.
+
+## Computer-use Skill delivery
+
+The 2026-08-22 review did not infer a provider-native desktop tool from ACP.
+Instead, it revalidated the existing fixed-source contract: Kilo discovers
+workspace Skills from `.kilo/skills`, `.kilocode/skills`, `.agents/skills`, and
+`.claude/skills`, and invokes a discovered Skill through `/name`. These are the
+same workspace roots declared by the extension composer profile. Tutti can
+therefore materialize its host-owned computer-use Skill into a runtime-proven
+root, while retaining the host driver readiness, operator switch, and user
+setting as independent gates. No paid prompt or desktop action was performed.
 
 ## Authentication and failure behavior
 

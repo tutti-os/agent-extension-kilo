@@ -55,6 +55,7 @@ const capabilityKeys = new Set([
   "mcpHttp",
   "mcpSse",
   "planMode",
+  "computerUse",
   "skills"
 ]);
 

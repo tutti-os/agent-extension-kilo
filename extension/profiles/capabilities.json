@@ -11,6 +11,7 @@
     "mcpHttp": true,
     "mcpSse": true,
     "planMode": true,
+    "computerUse": true,
     "skills": true
   }
 }
